@@ -19,6 +19,11 @@
 - **Khách hàng:** Xem thực đơn, lọc theo danh mục, tìm kiếm món, giỏ hàng, chọn hình thức phục vụ và bàn, thanh toán QR hoặc tiền mặt, xem hóa đơn (`bill.php`).
 - **Quản trị / Thu ngân:** Tổng quan quán (`dashboard`), bán hàng tại quầy (`pos`), quản lý đơn hàng (`orders`), quản lý sản phẩm & danh mục (`products`, `categories`), quản lý bàn (`tables`), quản lý kho & quy đổi đơn vị (`inventory`), báo cáo doanh thu & xuất CSV (`reports`).
 
+## Tài khoản demo
+- **Quản trị (Admin):** `huytruong` / Mật khẩu: `123456` (truy cập đầy đủ khu vực quản trị, POS, kho, báo cáo).
+- **Khách hàng:** Có thể tự đăng ký tại trang đăng ký hoặc đặt món trực tiếp trên giao diện khách hàng.
+- *Lưu ý:* Đây là tài khoản mẫu phục vụ chấm đồ án trên môi trường local (`quan_ly_cafe_db`), nên đổi mật khẩu nếu triển khai thực tế.
+
 ## Cấu trúc thư mục
 ```text
 cafe_quan_ly/
